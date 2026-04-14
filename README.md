@@ -1,4 +1,7 @@
-## Hi there 👋
+# Hi there! 👋
+
+I'm a **Senior DevOps Engineer & SRE**.  
+Been spending the last *15+ years automating developers' pain away.*
 
 <!--
 **stepbeta/stepbeta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
