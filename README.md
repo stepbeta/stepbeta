@@ -1,7 +1,7 @@
 # Hi there! 👋
 
 I'm a **Senior DevOps Engineer & SRE**.  
-Been spending the last *15+ years automating developers' pain away.*
+*Been spendin' the last 15+ years automating developers' pain away.*
 
 ---
 
