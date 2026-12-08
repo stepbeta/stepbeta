@@ -1,6 +1,6 @@
-# Hi there! 👋
+## Hi there! 👋
 
-I'm a **Senior DevOps Engineer & SRE**.  
+Professional Tinkerer.  
 *Been spendin' the last 15+ years automating developers' pain away.*
 
 ---
